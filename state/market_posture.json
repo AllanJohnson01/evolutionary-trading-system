@@ -1,29 +1,24 @@
 {
-  "as_of": "2026-11-28T17:45:00+00:00",
+  "as_of": "2026-12-01T17:30:00+00:00",
   "regime": "risk_off",
   "risk_dial": "0.10",
   "blackout_windows": [
     {
-      "start": "2026-12-01T14:30:00+00:00",
-      "end": "2026-12-01T15:30:00+00:00",
-      "reason": "ISM Manufacturing PMI (Mon Dec 1 10:00 ET), tier 1"
-    },
-    {
       "start": "2026-12-04T13:00:00+00:00",
       "end": "2026-12-04T14:00:00+00:00",
-      "reason": "November jobs report as listed in the FRED calendar (Fri Dec 4 08:30 ET), tier 1. Kept as a precaution because the BLS schedule says Dec 8"
+      "reason": "November jobs report / NFP (Fri Dec 4 08:30 ET), tier 1. The BLS schedule now confirms Dec 4, so the Dec 8 jobs window is removed"
     },
     {
-      "start": "2026-12-08T13:00:00+00:00",
-      "end": "2026-12-08T14:00:00+00:00",
-      "reason": "November jobs report per the BLS schedule (Tue Dec 8 08:30 ET), tier 1"
+      "start": "2026-12-09T18:30:00+00:00",
+      "end": "2026-12-09T20:30:00+00:00",
+      "reason": "FOMC decision + SEP (Wed Dec 9 14:00 ET) and Powell press conference (14:30 ET), tier 1. A 25bp hike is priced as near-certain"
     },
     {
       "start": "2026-12-10T13:00:00+00:00",
       "end": "2026-12-10T14:00:00+00:00",
-      "reason": "CPI (Thu Dec 10 08:30 ET), tier 1"
+      "reason": "November CPI (Thu Dec 10 08:30 ET), tier 1"
     }
   ],
-  "notes": "RISK-OFF held; risk_dial HELD at 0.10 (Sat Nov 28 weekend run). Confirmed Black Friday closes: S&P 500 7,297.49 (+1.6%, about +5.6% on the week), Nasdaq 24,129.50 (+2.3%), Dow 50,774.94 (+1.2%). AI and chip stocks led and all 11 sectors rose. VIX closed 23.81 (-11.2%, -34% on the week). The 0.10 hold test from the Nov 27 posture PASSES: the S&P close is above 7,100 and the VIX close is below 28. The step-up to 0.25 FAILS: the S&P close missed 7,300 by about 2.5 points, the VIX close is not below 22, and no positive spot BTC ETF flow day was confirmed (November outflows about $5.8B). Crypto has diverged from equities. BTC closed the Nov 27 UTC day just below $60K and is fading on Saturday at about $59.1K-$59.8K (-3% in 24h, -26% over the month). Support is about $56.8K, then the Nov 21 low of $55.5K. Resistance is about $64.9K. The equity rally came in a thin half-day session after a bad November, so it is not a confirmed bottom. Rates risk (hot core PCE, high December hike odds, tariffs) is unchanged. Rules at 0.10: equity momentum may hold or open only small starter longs with hard stops; no new semis/AI longs on the holiday-session rebound. NO new crypto starter longs until BTC closes a UTC day back above $60K. Mean-reversion keeps tail-buffered stops. Grid-Trader stays paused on equities. Crypto grids stay paused; the count of BTC UTC closes above $60K resets to zero. DCA-Accumulator: no new tranche this weekend; the Nov 27 tranche stands. GO TO 0.0 if BTC closes a UTC day below $57.8K, the S&P cash close is below 6,850, VIX closes above 35, or a U.S. strike on Iran / Hormuz closure is announced. Step up to 0.25 needs an S&P close above 7,300 AND a VIX close below 22 AND a positive spot BTC ETF flow day. Calendar: no tier-1 events inside this posture window (weekend). Forward blackouts are pre-loaded for ISM Dec 1, the jobs report (both Dec 4 and Dec 8 because the FRED and BLS dates conflict), and CPI Dec 10. They are pre-loaded because a stale posture degrades to risk_dial 0.5, which is above the current 0.10. The Sunday run must refresh before valid_until. Data caveats: Alpaca MCP still returns 401 on stock and crypto data, so prices come from press reports (AP/WRAL, Yahoo Finance, Swingfolio, Investing.com, The Glass Desk, CoinDesk, crypto.news, Traders Union). No Fear & Greed reading was found today (12 on Nov 27). The harness price_action_summary is still a TODO stub. The calendar fetcher still emits bogus daily FRED 'FOMC Minutes' entries and skips earnings (FMP_API_KEY not set).",
-  "valid_until": "2026-11-29T17:45:00+00:00"
+  "notes": "RISK-OFF held; risk_dial HELD at 0.10 (Tue Dec 1 run; the Sun Nov 29 and Mon Nov 30 runs did not happen, so the Nov 28 posture went stale at 2026-11-29T17:45Z and consumers fell back to 0.5 until now). Equities: Mon Nov 30 S&P 500 closed 7,344.73 (+0.65%), Nasdaq 24,479 (+1.45%), VIX about 21.7-22.0 (sources conflict: 21.68 vs 21.96). November ended -3.1% for the S&P. Tue Dec 1 intraday: S&P about +0.7% near 7,397; ISM Manufacturing 55.4 (cons 55.0, prior 55.5), prices paid down, employment up; JOLTS 7.74M beat 7.46M. Step-up test to 0.25: S&P close above 7,300 PASSES; VIX close below 22 PASSES (marginal, about 0.04 below 22 on one source); positive spot BTC ETF flow day FAILS (Nov 30 was -$423.5M, ninth straight outflow day; record -$6.2B in November). All three are required, so the dial stays at 0.10. New risk: Iran's IRGC says three tankers hit mines near the Strait of Hormuz; Brent about +5% to about $95, WTI about $86.50. This is escalation but NOT the go-to-0.0 trigger (no U.S. strike on Iran and no announced closure). Oil at these levels raises the inflation/hike risk into the Dec 9 FOMC and Dec 10 CPI. Crypto: BTC closed November -23% (worst month since June 2022), hit an overnight low near $57.8K, and rebounded to about $60.5K-$61.2K on Dec 1 (leverage returning, puts unwinding). A confirmed Nov 30 UTC close above $60K was NOT found. Rules at 0.10: equity momentum may hold or open only small starter longs with hard stops; no new semis/AI longs before Marvell earnings tonight and the Jensen Huang Senate testimony on Dec 3. Crypto starter longs stay blocked until a CONFIRMED BTC UTC daily close above $60K (Dec 1 close is the first candidate). Mean-reversion keeps tail-buffered stops. Grid-Trader stays paused on equities and crypto. DCA-Accumulator: no new tranche today. GO TO 0.0 if BTC closes a UTC day below $57.8K, the S&P cash close is below 6,850, VIX closes above 35, Brent closes above $105, or a U.S. strike on Iran / formal Hormuz closure is announced. STEP UP to 0.25 needs an S&P close above 7,300 AND a VIX close below 22 AND a positive spot BTC ETF flow day. Calendar: ISM/JOLTS today already passed (the Dec 1 14:30-15:30Z window is dropped as expired). Tier-2 this week: ADP Wed 08:15 ET, ISM Services Thu 10:00 ET, Huang Senate testimony Thu 10:00 ET. Earnings risk: Marvell/MongoDB/Credo/Okta tonight, Salesforce/Snowflake Wed after close. Forward tier-1 blackouts: NFP Dec 4, FOMC Dec 9, CPI Dec 10. Data caveats: Alpaca MCP still returns 401 on stock and crypto snapshots, so prices come from press reports (CNBC, Yahoo Finance, Benzinga, CoinDesk, Bitcoin Magazine, CoinGlass, Anadolu). No current Fear & Greed reading was found. Harness price_action_summary is still a TODO stub; the live FRED fetcher still emits bogus daily 'FOMC Minutes' entries, so the curated state/event_calendar.json was used instead.",
+  "valid_until": "2026-12-02T17:30:00+00:00"
 }
