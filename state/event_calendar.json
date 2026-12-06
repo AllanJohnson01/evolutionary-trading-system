@@ -1,206 +1,244 @@
 {
-  "fetched_at": "2026-11-30T01:07:11+00:00",
+  "fetched_at": "2026-12-06T23:03:23+00:00",
   "events": [
     {
-      "timestamp": "2026-11-30T00:00:00+00:00",
-      "symbol_scope": [
-        "KMNO",
-        "CARDS"
-      ],
-      "impact_tier": 1,
-      "description": "Crypto: Kamino (KMNO) and Collector Crypt (CARDS, ~59.3M tokens) unlocks. Small; time not published.",
-      "source": "tokenpost.com / phemex.com / kucoin.com"
-    },
-    {
-      "timestamp": "2026-11-30T17:00:00-05:00",
-      "symbol_scope": [
-        "RBRK"
-      ],
-      "impact_tier": 1,
-      "description": "Earnings after close: Rubrik (17:00). Consensus EPS conflicts across sources.",
-      "source": "stocktitan.net wk Nov 30 / tipranks.com"
-    },
-    {
-      "timestamp": "2026-12-01T00:00:00+00:00",
-      "symbol_scope": [
-        "SUI",
-        "EIGEN"
-      ],
-      "impact_tier": 1,
-      "description": "Crypto: Sui (SUI) unlock ~13M tokens (~$8M, 00:00 UTC); EigenLayer (EIGEN) unlock same day.",
-      "source": "phemex.com / bitcoinsistemi.com / thecoinrepublic.com"
-    },
-    {
-      "timestamp": "2026-12-01T10:00:00-05:00",
+      "timestamp": "2026-12-07T08:00:00-05:00",
       "symbol_scope": [],
-      "impact_tier": 3,
-      "description": "US: ISM Manufacturing PMI (Nov; cons ~55.0-55.2 vs 55.5 prior), JOLTS job openings (Oct), construction spending (Oct). First labor read of NFP week; Fed in pre-FOMC blackout (Dec 8-9 meeting, 25bp hike priced near-certain).",
-      "source": "theweekendspread.substack.com / tokenpost.com / stocktitan.net"
-    },
-    {
-      "timestamp": "2026-12-01T10:00:00-05:00",
-      "symbol_scope": [
-        "NVDA"
-      ],
       "impact_tier": 1,
-      "description": "Jensen Huang closed-door interviews with three House committees. Headline risk for NVDA/semis; no public testimony.",
-      "source": "thestandard.com.hk / tradingkey.com / cryptobriefing.com"
+      "description": "Crypto: SEC comment deadline on crypto custody rules for advisers/funds; Coinbase ZetaChain->ZETA (Ethereum) conversion runs Dec 7-10; Abu Dhabi Finance Week Dec 7-10. Upbit delists DNT/HBD.",
+      "source": "en.bitcoinsistemi.com"
     },
     {
-      "timestamp": "2026-12-01T16:05:00-05:00",
-      "symbol_scope": [
-        "MRVL",
-        "MDB",
-        "CRDO",
-        "OKTA",
-        "NTAP",
-        "TCOM",
-        "GTLB",
-        "BOX",
-        "ASAN"
-      ],
-      "impact_tier": 3,
-      "description": "Earnings after close: Marvell (call 16:30, AI custom-silicon/optics read-through), MongoDB (17:00), Credo (17:00), Okta (17:00), NetApp (17:30), Trip.com (19:00), GitLab, Box, Asana. Semis/AI catalyst in a fragile tape.",
-      "source": "stocktitan.net wk Nov 30 / tipranks.com / mlq.ai / journalarta.com"
-    },
-    {
-      "timestamp": "2026-12-02T00:00:00+00:00",
-      "symbol_scope": [
-        "BTW",
-        "ENA"
-      ],
-      "impact_tier": 2,
-      "description": "Crypto: Bitway (BTW) unlock ~101.6M tokens (~$132-136M, ~3.3% of circ. supply), largest of week (~$190M across ~15 tokens Nov 30-Dec 6); Ethena (ENA) ~40.6M (~$4M). Exact times not published.",
-      "source": "tokenpost.com / wisevoter.com / phemex.com / thecoinrepublic.com"
-    },
-    {
-      "timestamp": "2026-12-02T07:15:00-05:00",
-      "symbol_scope": [
-        "BNS",
-        "BMO",
-        "M",
-        "SIG",
-        "DCI"
-      ],
-      "impact_tier": 1,
-      "description": "Earnings before open: Scotiabank (07:15), BMO (08:15), Macy's, Signet, Donaldson.",
-      "source": "stocktitan.net wk Nov 30 / tickerspark.ai"
-    },
-    {
-      "timestamp": "2026-12-02T08:15:00-05:00",
+      "timestamp": "2026-12-07T11:00:00-05:00",
       "symbol_scope": [],
-      "impact_tier": 2,
-      "description": "US: ADP private payrolls (Nov). Setup for Friday NFP.",
-      "source": "stocktitan.net / theweekendspread.substack.com"
+      "impact_tier": 1,
+      "description": "US: NY Fed 1-yr inflation expectations (prior 3.9%); 3-yr note auction. Japan Q3 GDP final 18:50 ET. Fed in pre-FOMC blackout.",
+      "source": "riotimesonline.com / jorgai.com / litefinance.org"
     },
     {
-      "timestamp": "2026-12-02T16:05:00-05:00",
+      "timestamp": "2026-12-07T16:00:00+00:00",
       "symbol_scope": [
-        "CRM",
-        "SNOW",
-        "FIVE",
-        "AEO",
-        "NTSK"
-      ],
-      "impact_tier": 3,
-      "description": "Earnings after close: Salesforce (call 17:00; options price ~10.5% move vs 6.8% norm, 'SaaSpocalypse' test), Snowflake (17:00), Five Below (16:15), American Eagle, Netskope. One preview lists CRM/SNOW Dec 3; most say Dec 2.",
-      "source": "fourweekmba.com / techi.com / benzinga.com / stocktitan.net"
-    },
-    {
-      "timestamp": "2026-12-03T00:00:00+00:00",
-      "symbol_scope": [
-        "ICNT"
+        "DGAI"
       ],
       "impact_tier": 1,
-      "description": "Crypto: Impossible Cloud Network (ICNT) unlock ~19.5M tokens (~$5.9M).",
-      "source": "phemex.com / bitcoinsistemi.com"
+      "description": "Crypto: DGrid AI (DGAI) unlock ~2.48M tokens (~$2.1M), 16:00 UTC.",
+      "source": "wisevoter.com"
     },
     {
-      "timestamp": "2026-12-03T07:30:00-05:00",
+      "timestamp": "2026-12-07T16:05:00-05:00",
       "symbol_scope": [
-        "KR",
-        "DG",
-        "RY",
-        "TD",
-        "CM",
-        "HRL",
-        "BF.B",
-        "PVH",
-        "SAIC"
-      ],
-      "impact_tier": 2,
-      "description": "Earnings before open: Kroger, Dollar General (call 09:00), RBC, TD (09:30), CIBC (07:30), Hormel, Brown-Forman, PVH, SAIC. Consumer + Canadian bank read-through.",
-      "source": "stocktitan.net wk Nov 30 / tickerspark.ai"
-    },
-    {
-      "timestamp": "2026-12-03T08:30:00-05:00",
-      "symbol_scope": [],
-      "impact_tier": 2,
-      "description": "US: initial/continuing jobless claims (08:30); ISM Services PMI (Nov, cons ~54.5) and factory orders (Oct) at 10:00.",
-      "source": "theweekendspread.substack.com / stocktitan.net"
-    },
-    {
-      "timestamp": "2026-12-03T10:00:00-05:00",
-      "symbol_scope": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "MRVL",
-        "TSM"
-      ],
-      "impact_tier": 2,
-      "description": "Jensen Huang public testimony before Senate Banking Committee (10:00 ET); coincides with ISM Services. Export-control/China headline risk for semis.",
-      "source": "thestandard.com.hk / tradingkey.com / bitbase.com"
-    },
-    {
-      "timestamp": "2026-12-03T16:05:00-05:00",
-      "symbol_scope": [
-        "ULTA",
-        "VEEV",
-        "DOCU",
-        "IOT",
-        "GWRE",
-        "COO",
-        "S",
-        "PATH"
-      ],
-      "impact_tier": 2,
-      "description": "Earnings after close: Ulta (16:30), Veeva, DocuSign, Samsara, Guidewire, CooperCos (17:00), SentinelOne, UiPath.",
-      "source": "stocktitan.net wk Nov 30"
-    },
-    {
-      "timestamp": "2026-12-04T08:30:00-05:00",
-      "symbol_scope": [],
-      "impact_tier": 3,
-      "description": "US: November Employment Situation (NFP). Cons ~+90k, UE 4.1%, AHE +0.3% m/m. Last jobs report before Dec 8-9 FOMC. BLS schedule CONFIRMS Dec 4 (Dec 8 is Q3 Productivity & Costs revision) -- the Dec 8 NFP blackout in the current posture can be dropped.",
-      "source": "bls.gov schedule 2026 / theweekendspread.substack.com / cmsinvestments.substack.com"
-    },
-    {
-      "timestamp": "2026-12-06T00:00:00+00:00",
-      "symbol_scope": [
-        "GRAM"
+        "TOL"
       ],
       "impact_tier": 1,
-      "description": "Crypto: Gram (GRAM) unlock ~36.6M tokens (~$34M), 00:00 UTC Dec 6 (Dec 5 US evening).",
-      "source": "phemex.com / tokenpost.com"
+      "description": "Earnings: Toll Brothers (single source; timing not published). Housing read-through.",
+      "source": "tickerspark.ai"
+    },
+    {
+      "timestamp": "2026-12-08T00:00:00+00:00",
+      "symbol_scope": [
+        "STABLE"
+      ],
+      "impact_tier": 1,
+      "description": "Crypto: Stable (STABLE) unlock ~$31.0M, 00:00 UTC.",
+      "source": "en.bitcoinsistemi.com"
+    },
+    {
+      "timestamp": "2026-12-07T22:30:00-05:00",
+      "symbol_scope": [],
+      "impact_tier": 1,
+      "description": "RBA decision (03:30 UTC Tue), rate 4.85% after November hike; pause possible. Bullock presser 23:30 ET.",
+      "source": "litefinance.org"
+    },
+    {
+      "timestamp": "2026-12-08T07:00:00-05:00",
+      "symbol_scope": [
+        "AZO",
+        "SUNB"
+      ],
+      "impact_tier": 1,
+      "description": "Earnings before open: AutoZone, Sunbelt Rentals.",
+      "source": "openingbelldailynews.com / tickerspark.ai"
+    },
+    {
+      "timestamp": "2026-12-08T08:30:00-05:00",
+      "symbol_scope": [],
+      "impact_tier": 1,
+      "description": "US: Oct trade balance (prior -$105B), Q3 productivity/ULC revision; 10-yr note reopening. RBNZ decision 20:00 ET (2.75%, hike or hold); China Nov CPI/PPI 20:30 ET.",
+      "source": "riotimesonline.com / jorgai.com / litefinance.org"
+    },
+    {
+      "timestamp": "2026-12-08T16:05:00-05:00",
+      "symbol_scope": [
+        "SNPS",
+        "LULU",
+        "CASY",
+        "GME",
+        "AVAV",
+        "BRZE",
+        "SAIL",
+        "OLLI",
+        "ASO"
+      ],
+      "impact_tier": 2,
+      "description": "Earnings Dec 8: Synopsys and Casey's after close; lululemon, GameStop, AeroVironment, Braze, SailPoint, Ollie's, Academy Sports (timing not confirmed). SNPS is the EDA/semis read-through ahead of AVGO.",
+      "source": "tipranks.com / tickerspark.ai / openingbelldailynews.com"
+    },
+    {
+      "timestamp": "2026-12-09T00:00:00+00:00",
+      "symbol_scope": [
+        "ADI"
+      ],
+      "impact_tier": 2,
+      "description": "Crypto: ADI unlock ~11.38M tokens (~$79.7M), largest of week; time not published. One tracker labels this NAME at 131% of market cap -- verify before trading.",
+      "source": "en.bitcoinsistemi.com"
+    },
+    {
+      "timestamp": "2026-12-09T08:00:00+00:00",
+      "symbol_scope": [
+        "WET"
+      ],
+      "impact_tier": 2,
+      "description": "Crypto: HumidiFi (WET) unlock ~256M tokens (~$7.5M) at 08:00 UTC = ~52.7% of circulating supply. Small $ but large supply shock.",
+      "source": "wisevoter.com"
+    },
+    {
+      "timestamp": "2026-12-09T09:45:00-05:00",
+      "symbol_scope": [],
+      "impact_tier": 1,
+      "description": "Bank of Canada decision (2.50%; pause possible), Macklem presser 10:30 ET. Mexico CPI 07:00 ET.",
+      "source": "litefinance.org / riotimesonline.com"
     },
     {
       "timestamp": "2026-12-09T14:00:00-05:00",
       "symbol_scope": [],
       "impact_tier": 3,
-      "description": "LOOKAHEAD: FOMC decision (Dec 8-9) + SEP/dot plot, Powell presser 14:30. 25bp hike priced near-certain. Pre-load blackout.",
-      "source": "tokenpost.com / cmsinvestments.substack.com"
+      "description": "FOMC decision + SEP/dot plot (14:00 ET), Chair Warsh presser 14:30. 25bp hike 3.75-4.00% -> 4.00-4.25% priced ~97% (Polymarket, Dec 6); Barclays flags 50bp risk. Posture already carries 18:30-20:30 UTC blackout.",
+      "source": "riotimesonline.com / jorgai.com / litefinance.org / en.bitcoinsistemi.com"
+    },
+    {
+      "timestamp": "2026-12-09T16:05:00-05:00",
+      "symbol_scope": [
+        "AVGO",
+        "ADBE",
+        "CHWY",
+        "CPB",
+        "MTN",
+        "NVDA",
+        "MRVL",
+        "AMD",
+        "TSM"
+      ],
+      "impact_tier": 3,
+      "description": "Earnings after close, same evening as FOMC: Broadcom FQ4 (cons ~$3.81 EPS / $34.89B rev, ~9.6% implied move; AI-trade test), Adobe (cons ~$6.33 / $6.83B, ~11% implied; one Benzinga preview says Thu), plus Chewy, Campbell's, Vail. AVGO read-through for NVDA/MRVL/AMD/TSM.",
+      "source": "openingbelldailynews.com / tipranks.com / tradingview.com (Benzinga) / tradingkey.com"
+    },
+    {
+      "timestamp": "2026-12-10T00:00:00+00:00",
+      "symbol_scope": [
+        "BABY"
+      ],
+      "impact_tier": 1,
+      "description": "Crypto: Babylon (BABY) unlock ~$1.3M, 00:00 UTC.",
+      "source": "en.bitcoinsistemi.com"
+    },
+    {
+      "timestamp": "2026-12-10T03:30:00-05:00",
+      "symbol_scope": [],
+      "impact_tier": 1,
+      "description": "SNB decision (hold at 0.0% expected). German HICP final 02:00 ET.",
+      "source": "litefinance.org"
+    },
+    {
+      "timestamp": "2026-12-10T07:00:00-05:00",
+      "symbol_scope": [
+        "CIEN"
+      ],
+      "impact_tier": 1,
+      "description": "Earnings before open: Ciena (optical/AI networking).",
+      "source": "openingbelldailynews.com"
     },
     {
       "timestamp": "2026-12-10T08:30:00-05:00",
       "symbol_scope": [],
       "impact_tier": 3,
-      "description": "LOOKAHEAD: November CPI (day after FOMC). Pre-load blackout.",
-      "source": "tokenpost.com / market_posture.json (2026-11-28)"
+      "description": "US: November CPI, day after FOMC. Cons headline 0.0% m/m (prior 0.4%), 3.7% y/y; core 0.2% m/m (prior 0.3%), 2.9% y/y (single source; Barclays -0.1% m/m headline). Jobless claims (prior 181k) same time. 30-yr reopening 13:00. Fed blackout ends.",
+      "source": "en.bitcoinsistemi.com / riotimesonline.com / jorgai.com"
+    },
+    {
+      "timestamp": "2026-12-10T16:05:00-05:00",
+      "symbol_scope": [
+        "COST",
+        "RH",
+        "PL"
+      ],
+      "impact_tier": 2,
+      "description": "Earnings after close: Costco FQ1 (cons ~$4.93-4.94 EPS / ~$74.5-74.7B rev). RH and Planet Labs same day (timing not confirmed).",
+      "source": "openingbelldailynews.com / tipranks.com / journalarta.com"
+    },
+    {
+      "timestamp": "2026-12-11T00:00:00+00:00",
+      "symbol_scope": [
+        "ALLO"
+      ],
+      "impact_tier": 1,
+      "description": "Crypto: Allora (ALLO) unlock ~$2.35M, 00:00 UTC.",
+      "source": "en.bitcoinsistemi.com"
+    },
+    {
+      "timestamp": "2026-12-11T08:30:00-05:00",
+      "symbol_scope": [],
+      "impact_tier": 2,
+      "description": "US: November retail sales (date conflict: LiteFinance Dec 11 vs Jorgai Dec 16; prior +0.2% m/m). First post-FOMC Fed speakers: Goolsbee ~09:40 ET, Cook and Waller 14:00 ET. Brazil IPCA.",
+      "source": "litefinance.org / jorgai.com / en.bitcoinsistemi.com"
+    },
+    {
+      "timestamp": "2026-12-12T00:00:00+00:00",
+      "symbol_scope": [
+        "M",
+        "APT"
+      ],
+      "impact_tier": 1,
+      "description": "Crypto: MemeCore (M) unlock ~56.1M tokens (~$29.8M, 2.0% circ) and Aptos (APT) ~4.5M (~$1.6M; another tracker says 11.3M / $8.9M), 00:00 UTC Dec 12 = Fri 19:00 ET.",
+      "source": "wisevoter.com / en.bitcoinsistemi.com"
+    },
+    {
+      "timestamp": "2026-12-12T16:00:00+00:00",
+      "symbol_scope": [
+        "UB",
+        "ESP",
+        "PUMP"
+      ],
+      "impact_tier": 1,
+      "description": "Crypto: Unibase (UB) unlock ~312M tokens (~$27.1M, 5.9% circ) 16:00 UTC; Espresso (ESP) ~19.9M (~$1.7M) 19:00 UTC; Pump.fun (PUMP) ~$14.5-19.1M (date conflicts: Dec 12 vs Dec 14).",
+      "source": "wisevoter.com / en.bitcoinsistemi.com"
+    },
+    {
+      "timestamp": "2026-12-13T18:50:00-05:00",
+      "symbol_scope": [],
+      "impact_tier": 1,
+      "description": "Japan Q4 Tankan (prior 24). UP token unlock Dec 13 (size not published).",
+      "source": "litefinance.org / en.bitcoinsistemi.com"
+    },
+    {
+      "timestamp": "2026-12-14T16:05:00-05:00",
+      "symbol_scope": [
+        "ORCL"
+      ],
+      "impact_tier": 2,
+      "description": "LOOKAHEAD (TENTATIVE): Oracle FQ2. Q1 call implied Dec 14; calendars also list Dec 9/10. Not confirmed by Oracle IR as of Dec 6 -- recheck.",
+      "source": "days.to / financecalendar.com / news.ifyouspent.com"
+    },
+    {
+      "timestamp": "2026-12-15T08:30:00-05:00",
+      "symbol_scope": [],
+      "impact_tier": 2,
+      "description": "LOOKAHEAD: November PPI (Dec 15); retail sales may land Dec 16.",
+      "source": "jorgai.com"
     }
   ],
   "fetch_errors": [
-    "Programmatic fetcher not used: FMP_API_KEY unset; FRED feed emits spurious FOMC Minutes dates. Events assembled manually from press calendars and the BLS release schedule.",
-    "Alpaca MCP not used for calendar data (prior runs: 401 on market data)."
+    "Programmatic fetcher not used: FMP_API_KEY unset; FRED feed emits spurious FOMC Minutes dates. Events assembled manually from press calendars.",
+    "Alpaca MCP not used for calendar data (prior runs: 401 on market data).",
+    "Unconfirmed: Oracle FQ2 date; retail sales Dec 11 vs Dec 16; ADI/NAME unlock identity and size; APT unlock size; PUMP date; ADI/UP times. Single-source CPI consensus."
   ]
 }
