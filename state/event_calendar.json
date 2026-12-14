@@ -1,244 +1,248 @@
 {
-  "fetched_at": "2026-12-06T23:03:23+00:00",
+  "fetched_at": "2026-12-13T23:03:53+00:00",
   "events": [
     {
-      "timestamp": "2026-12-07T08:00:00-05:00",
-      "symbol_scope": [],
+      "timestamp": "2026-12-14T00:00:00+00:00",
+      "symbol_scope": [
+        "C",
+        "YZY"
+      ],
       "impact_tier": 1,
-      "description": "Crypto: SEC comment deadline on crypto custody rules for advisers/funds; Coinbase ZetaChain->ZETA (Ethereum) conversion runs Dec 7-10; Abu Dhabi Finance Week Dec 7-10. Upbit delists DNT/HBD.",
-      "source": "en.bitcoinsistemi.com"
+      "description": "Crypto: Chainbase (C) unlock ~$1.15M (4.93% of mkt cap), 00:00 UTC. YZY unlock ~29.17M tokens (~$8.4M, 3.95% circ) ~03:00 UTC.",
+      "source": "kucoin.com / wisevoter.com"
     },
     {
-      "timestamp": "2026-12-07T11:00:00-05:00",
-      "symbol_scope": [],
-      "impact_tier": 1,
-      "description": "US: NY Fed 1-yr inflation expectations (prior 3.9%); 3-yr note auction. Japan Q3 GDP final 18:50 ET. Fed in pre-FOMC blackout.",
-      "source": "riotimesonline.com / jorgai.com / litefinance.org"
-    },
-    {
-      "timestamp": "2026-12-07T16:00:00+00:00",
+      "timestamp": "2026-12-14T08:00:00+00:00",
       "symbol_scope": [
         "DGAI"
       ],
       "impact_tier": 1,
-      "description": "Crypto: DGrid AI (DGAI) unlock ~2.48M tokens (~$2.1M), 16:00 UTC.",
+      "description": "Crypto: DGrid AI (DGAI) unlock ~2.48M tokens (~$2.1M, 1.33% circ), 08:00 UTC.",
       "source": "wisevoter.com"
     },
     {
-      "timestamp": "2026-12-07T16:05:00-05:00",
+      "timestamp": "2026-12-14T11:00:00+00:00",
       "symbol_scope": [
-        "TOL"
-      ],
-      "impact_tier": 1,
-      "description": "Earnings: Toll Brothers (single source; timing not published). Housing read-through.",
-      "source": "tickerspark.ai"
-    },
-    {
-      "timestamp": "2026-12-08T00:00:00+00:00",
-      "symbol_scope": [
-        "STABLE"
-      ],
-      "impact_tier": 1,
-      "description": "Crypto: Stable (STABLE) unlock ~$31.0M, 00:00 UTC.",
-      "source": "en.bitcoinsistemi.com"
-    },
-    {
-      "timestamp": "2026-12-07T22:30:00-05:00",
-      "symbol_scope": [],
-      "impact_tier": 1,
-      "description": "RBA decision (03:30 UTC Tue), rate 4.85% after November hike; pause possible. Bullock presser 23:30 ET.",
-      "source": "litefinance.org"
-    },
-    {
-      "timestamp": "2026-12-08T07:00:00-05:00",
-      "symbol_scope": [
-        "AZO",
-        "SUNB"
-      ],
-      "impact_tier": 1,
-      "description": "Earnings before open: AutoZone, Sunbelt Rentals.",
-      "source": "openingbelldailynews.com / tickerspark.ai"
-    },
-    {
-      "timestamp": "2026-12-08T08:30:00-05:00",
-      "symbol_scope": [],
-      "impact_tier": 1,
-      "description": "US: Oct trade balance (prior -$105B), Q3 productivity/ULC revision; 10-yr note reopening. RBNZ decision 20:00 ET (2.75%, hike or hold); China Nov CPI/PPI 20:30 ET.",
-      "source": "riotimesonline.com / jorgai.com / litefinance.org"
-    },
-    {
-      "timestamp": "2026-12-08T16:05:00-05:00",
-      "symbol_scope": [
-        "SNPS",
-        "LULU",
-        "CASY",
-        "GME",
-        "AVAV",
-        "BRZE",
-        "SAIL",
-        "OLLI",
-        "ASO"
+        "PIEVERSE"
       ],
       "impact_tier": 2,
-      "description": "Earnings Dec 8: Synopsys and Casey's after close; lululemon, GameStop, AeroVironment, Braze, SailPoint, Ollie's, Academy Sports (timing not confirmed). SNPS is the EDA/semis read-through ahead of AVGO.",
-      "source": "tipranks.com / tickerspark.ai / openingbelldailynews.com"
-    },
-    {
-      "timestamp": "2026-12-09T00:00:00+00:00",
-      "symbol_scope": [
-        "ADI"
-      ],
-      "impact_tier": 2,
-      "description": "Crypto: ADI unlock ~11.38M tokens (~$79.7M), largest of week; time not published. One tracker labels this NAME at 131% of market cap -- verify before trading.",
-      "source": "en.bitcoinsistemi.com"
-    },
-    {
-      "timestamp": "2026-12-09T08:00:00+00:00",
-      "symbol_scope": [
-        "WET"
-      ],
-      "impact_tier": 2,
-      "description": "Crypto: HumidiFi (WET) unlock ~256M tokens (~$7.5M) at 08:00 UTC = ~52.7% of circulating supply. Small $ but large supply shock.",
+      "description": "Crypto: Pieverse (PIEVERSE) unlock ~36.19M tokens (~$166M per Wisevoter, ~9.84% circ) 06:00 ET. Largest unlock of the week. The $ value is single-source and exceeds KuCoin's $74M weekly total, so treat it as unverified.",
       "source": "wisevoter.com"
     },
     {
-      "timestamp": "2026-12-09T09:45:00-05:00",
+      "timestamp": "2026-12-14T08:30:00-05:00",
       "symbol_scope": [],
       "impact_tier": 1,
-      "description": "Bank of Canada decision (2.50%; pause possible), Macklem presser 10:30 ET. Mexico CPI 07:00 ET.",
-      "source": "litefinance.org / riotimesonline.com"
-    },
-    {
-      "timestamp": "2026-12-09T14:00:00-05:00",
-      "symbol_scope": [],
-      "impact_tier": 3,
-      "description": "FOMC decision + SEP/dot plot (14:00 ET), Chair Warsh presser 14:30. 25bp hike 3.75-4.00% -> 4.00-4.25% priced ~97% (Polymarket, Dec 6); Barclays flags 50bp risk. Posture already carries 18:30-20:30 UTC blackout.",
-      "source": "riotimesonline.com / jorgai.com / litefinance.org / en.bitcoinsistemi.com"
-    },
-    {
-      "timestamp": "2026-12-09T16:05:00-05:00",
-      "symbol_scope": [
-        "AVGO",
-        "ADBE",
-        "CHWY",
-        "CPB",
-        "MTN",
-        "NVDA",
-        "MRVL",
-        "AMD",
-        "TSM"
-      ],
-      "impact_tier": 3,
-      "description": "Earnings after close, same evening as FOMC: Broadcom FQ4 (cons ~$3.81 EPS / $34.89B rev, ~9.6% implied move; AI-trade test), Adobe (cons ~$6.33 / $6.83B, ~11% implied; one Benzinga preview says Thu), plus Chewy, Campbell's, Vail. AVGO read-through for NVDA/MRVL/AMD/TSM.",
-      "source": "openingbelldailynews.com / tipranks.com / tradingview.com (Benzinga) / tradingkey.com"
-    },
-    {
-      "timestamp": "2026-12-10T00:00:00+00:00",
-      "symbol_scope": [
-        "BABY"
-      ],
-      "impact_tier": 1,
-      "description": "Crypto: Babylon (BABY) unlock ~$1.3M, 00:00 UTC.",
-      "source": "en.bitcoinsistemi.com"
-    },
-    {
-      "timestamp": "2026-12-10T03:30:00-05:00",
-      "symbol_scope": [],
-      "impact_tier": 1,
-      "description": "SNB decision (hold at 0.0% expected). German HICP final 02:00 ET.",
-      "source": "litefinance.org"
-    },
-    {
-      "timestamp": "2026-12-10T07:00:00-05:00",
-      "symbol_scope": [
-        "CIEN"
-      ],
-      "impact_tier": 1,
-      "description": "Earnings before open: Ciena (optical/AI networking).",
-      "source": "openingbelldailynews.com"
-    },
-    {
-      "timestamp": "2026-12-10T08:30:00-05:00",
-      "symbol_scope": [],
-      "impact_tier": 3,
-      "description": "US: November CPI, day after FOMC. Cons headline 0.0% m/m (prior 0.4%), 3.7% y/y; core 0.2% m/m (prior 0.3%), 2.9% y/y (single source; Barclays -0.1% m/m headline). Jobless claims (prior 181k) same time. 30-yr reopening 13:00. Fed blackout ends.",
-      "source": "en.bitcoinsistemi.com / riotimesonline.com / jorgai.com"
-    },
-    {
-      "timestamp": "2026-12-10T16:05:00-05:00",
-      "symbol_scope": [
-        "COST",
-        "RH",
-        "PL"
-      ],
-      "impact_tier": 2,
-      "description": "Earnings after close: Costco FQ1 (cons ~$4.93-4.94 EPS / ~$74.5-74.7B rev). RH and Planet Labs same day (timing not confirmed).",
-      "source": "openingbelldailynews.com / tipranks.com / journalarta.com"
-    },
-    {
-      "timestamp": "2026-12-11T00:00:00+00:00",
-      "symbol_scope": [
-        "ALLO"
-      ],
-      "impact_tier": 1,
-      "description": "Crypto: Allora (ALLO) unlock ~$2.35M, 00:00 UTC.",
-      "source": "en.bitcoinsistemi.com"
-    },
-    {
-      "timestamp": "2026-12-11T08:30:00-05:00",
-      "symbol_scope": [],
-      "impact_tier": 2,
-      "description": "US: November retail sales (date conflict: LiteFinance Dec 11 vs Jorgai Dec 16; prior +0.2% m/m). First post-FOMC Fed speakers: Goolsbee ~09:40 ET, Cook and Waller 14:00 ET. Brazil IPCA.",
-      "source": "litefinance.org / jorgai.com / en.bitcoinsistemi.com"
-    },
-    {
-      "timestamp": "2026-12-12T00:00:00+00:00",
-      "symbol_scope": [
-        "M",
-        "APT"
-      ],
-      "impact_tier": 1,
-      "description": "Crypto: MemeCore (M) unlock ~56.1M tokens (~$29.8M, 2.0% circ) and Aptos (APT) ~4.5M (~$1.6M; another tracker says 11.3M / $8.9M), 00:00 UTC Dec 12 = Fri 19:00 ET.",
-      "source": "wisevoter.com / en.bitcoinsistemi.com"
-    },
-    {
-      "timestamp": "2026-12-12T16:00:00+00:00",
-      "symbol_scope": [
-        "UB",
-        "ESP",
-        "PUMP"
-      ],
-      "impact_tier": 1,
-      "description": "Crypto: Unibase (UB) unlock ~312M tokens (~$27.1M, 5.9% circ) 16:00 UTC; Espresso (ESP) ~19.9M (~$1.7M) 19:00 UTC; Pump.fun (PUMP) ~$14.5-19.1M (date conflicts: Dec 12 vs Dec 14).",
-      "source": "wisevoter.com / en.bitcoinsistemi.com"
-    },
-    {
-      "timestamp": "2026-12-13T18:50:00-05:00",
-      "symbol_scope": [],
-      "impact_tier": 1,
-      "description": "Japan Q4 Tankan (prior 24). UP token unlock Dec 13 (size not published).",
-      "source": "litefinance.org / en.bitcoinsistemi.com"
+      "description": "Canada Nov CPI (cons -0.4% m/m, prior +0.2%; trimmed 1.8-1.9% y/y). India CPI 05:30 ET. Japan Q4 Tankan was released Sun evening ET.",
+      "source": "fxbrokertrust.com / riotimesonline.com / litefinance.org"
     },
     {
       "timestamp": "2026-12-14T16:05:00-05:00",
       "symbol_scope": [
         "ORCL"
       ],
-      "impact_tier": 2,
-      "description": "LOOKAHEAD (TENTATIVE): Oracle FQ2. Q1 call implied Dec 14; calendars also list Dec 9/10. Not confirmed by Oracle IR as of Dec 6 -- recheck.",
-      "source": "days.to / financecalendar.com / news.ifyouspent.com"
+      "impact_tier": 3,
+      "description": "Earnings after close: Oracle FQ2 (cons ~$1.89 EPS / ~$21.3B rev). The date is now consistent across week-ahead sources. AI-infrastructure/capex bellwether after last week's AI-trade selloff; read-through to NVDA, AVGO, MU and the AI complex.",
+      "source": "openingbelldailynews.com / stocktitan.net / investing.com"
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00+00:00",
+      "symbol_scope": [
+        "STRK"
+      ],
+      "impact_tier": 1,
+      "description": "Crypto: Starknet (STRK) unlock ~127M tokens (~$4.8-4.9M, 3.15% circ). Time conflict: Wisevoter 00:00 UTC vs KuCoin 12:00 UTC.",
+      "source": "wisevoter.com / kucoin.com"
+    },
+    {
+      "timestamp": "2026-12-14T21:00:00-05:00",
+      "symbol_scope": [],
+      "impact_tier": 1,
+      "description": "China Nov activity data at 02:00 UTC Tue: industrial production (cons 5.0%, prior 4.8%), retail sales, unemployment (prior 5.1%). UK labour data 02:00 ET Tue (unemployment cons 4.6%).",
+      "source": "riotimesonline.com / litefinance.org"
     },
     {
       "timestamp": "2026-12-15T08:30:00-05:00",
       "symbol_scope": [],
       "impact_tier": 2,
-      "description": "LOOKAHEAD: November PPI (Dec 15); retail sales may land Dec 16.",
-      "source": "jorgai.com"
+      "description": "US: November PPI (headline cons -0.2% m/m vs prior +0.3%; core cons +0.2% vs 0.3%; other sources list +0.2% headline). Empire State survey same morning. First producer-price print after the Dec 9 FOMC hike.",
+      "source": "fxbrokertrust.com / talkmarkets.com / riotimesonline.com"
+    },
+    {
+      "timestamp": "2026-12-15T16:05:00-05:00",
+      "symbol_scope": [
+        "HEI"
+      ],
+      "impact_tier": 1,
+      "description": "Earnings after close: HEICO. BoC Gov. Macklem speech 11:30 ET; Chile central bank decision 16:00 ET (hold ~90% priced).",
+      "source": "openingbelldailynews.com / litefinance.org / riotimesonline.com"
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00+00:00",
+      "symbol_scope": [
+        "ARB",
+        "STBL",
+        "MAGMA",
+        "GPS",
+        "VALVE",
+        "ROLL",
+        "DNA",
+        "CRO"
+      ],
+      "impact_tier": 1,
+      "description": "Crypto unlocks 00:00 UTC: Arbitrum (ARB) ~$9.4M (1.34% mkt cap); STBL ~$5.7M (~46% of mkt cap, large relative size); Magma (MAGMA) ~$4.6M (11.8%); Valve, GoPlus, RollX ~$1.1-1.4M each. NeoSoul (DNA) ~$1.6M at 12:00 UTC. Cronos unlock also listed (size not published).",
+      "source": "kucoin.com / wisevoter.com"
+    },
+    {
+      "timestamp": "2026-12-16T02:00:00-05:00",
+      "symbol_scope": [],
+      "impact_tier": 1,
+      "description": "UK November CPI 07:00 UTC (y/y cons 3.7% from 3.6%). Euro area/UK flash PMIs 04:00-04:30 ET.",
+      "source": "fxbrokertrust.com / riotimesonline.com / litefinance.org"
+    },
+    {
+      "timestamp": "2026-12-16T08:30:00-05:00",
+      "symbol_scope": [],
+      "impact_tier": 2,
+      "description": "US: November retail sales (headline cons ~0.0% m/m, prior +0.2%; ex-autos cons -0.1%, prior +0.6%; TalkMarkets has +0.6%). Industrial production 09:15 ET; S&P Global flash PMIs 09:45 ET.",
+      "source": "fxbrokertrust.com / talkmarkets.com / riotimesonline.com"
+    },
+    {
+      "timestamp": "2026-12-16T16:45:00-05:00",
+      "symbol_scope": [],
+      "impact_tier": 1,
+      "description": "New Zealand Q3 GDP (cons +0.5% q/q, prior +0.2%). Australia Nov jobs 19:30 ET (cons +20.5k, unemployment 4.9%).",
+      "source": "fxbrokertrust.com / litefinance.org"
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00+00:00",
+      "symbol_scope": [
+        "PENGU",
+        "ERA",
+        "ZK"
+      ],
+      "impact_tier": 1,
+      "description": "Crypto unlocks: Pudgy Penguins (PENGU) ~$2.3M and Caldera (ERA) ~$1.1M (16% of mkt cap) at 00:00 UTC; ZKsync (ZK) ~$1.0M at 10:00 UTC.",
+      "source": "kucoin.com"
+    },
+    {
+      "timestamp": "2026-12-17T06:45:00-05:00",
+      "symbol_scope": [
+        "ACN",
+        "CTAS"
+      ],
+      "impact_tier": 2,
+      "description": "Earnings before open: Accenture FQ1 (cons ~$3.94-3.99 EPS; call 08:00 ET), an AI-services/IT-spend read; Cintas FQ2 (call 10:00 ET). US initial jobless claims 08:30 ET.",
+      "source": "investing.com / openingbelldailynews.com / riotimesonline.com"
+    },
+    {
+      "timestamp": "2026-12-17T07:00:00-05:00",
+      "symbol_scope": [],
+      "impact_tier": 2,
+      "description": "Bank of England decision 12:00 UTC: 25bp hike 4.00% -> 4.25% expected (vote cons 8-0-1); LiteFinance says the outcome is open. ECB follows at 13:15 UTC (08:15 ET): 25bp hike (MRO 2.65% -> 2.90%) expected by FXBrokerTrust, while LiteFinance says a pause is possible. Lagarde presser at 08:45 ET.",
+      "source": "fxbrokertrust.com / litefinance.org / centralbank.watch"
+    },
+    {
+      "timestamp": "2026-12-17T14:00:00-05:00",
+      "symbol_scope": [],
+      "impact_tier": 1,
+      "description": "Banxico decision (hold ~98% priced). Czech CNB 08:30 ET, Taiwan, Philippines and Egypt decisions earlier in the day.",
+      "source": "riotimesonline.com"
+    },
+    {
+      "timestamp": "2026-12-17T16:00:00-05:00",
+      "symbol_scope": [
+        "MU",
+        "NKE"
+      ],
+      "impact_tier": 3,
+      "description": "Earnings after close: Micron FQ1 (cons ~$38-39 EPS; call 16:30 ET; ~$856B mkt cap). HBM/DRAM pricing and AI-memory guidance. Nike FQ2 after close the same evening (cons ~$0.38 EPS; one roundup lists Dec 16, but Nike's own announcement says Dec 17).",
+      "source": "openingbelldailynews.com / stocktitan.net / investing.com"
+    },
+    {
+      "timestamp": "2026-12-17T18:30:00-05:00",
+      "symbol_scope": [],
+      "impact_tier": 1,
+      "description": "Japan November CPI (prior 2.3%), the eve of the BoJ decision.",
+      "source": "riotimesonline.com"
+    },
+    {
+      "timestamp": "2026-12-18T00:00:00+00:00",
+      "symbol_scope": [
+        "BARD"
+      ],
+      "impact_tier": 1,
+      "description": "Crypto: Lombard (BARD) unlock ~$1.6M, 00:00 UTC.",
+      "source": "kucoin.com"
+    },
+    {
+      "timestamp": "2026-12-17T22:00:00-05:00",
+      "symbol_scope": [],
+      "impact_tier": 2,
+      "description": "Bank of Japan decision (statement around midday Tokyo, Fri; exact time unconfirmed). FXBrokerTrust expects a 25bp hike 1.25% -> 1.50%; LiteFinance expects a hold. Ueda presser ~06:30 UTC. Yen-carry risk to crypto and the global risk complex.",
+      "source": "fxbrokertrust.com / litefinance.org / globalbankingandfinance.com"
+    },
+    {
+      "timestamp": "2026-12-18T07:00:00-05:00",
+      "symbol_scope": [
+        "DRI",
+        "CCL"
+      ],
+      "impact_tier": 1,
+      "description": "Earnings before open: Darden, Carnival. UK retail sales 02:00 ET. Russia CBR decision 05:30 ET.",
+      "source": "openingbelldailynews.com / litefinance.org / riotimesonline.com"
+    },
+    {
+      "timestamp": "2026-12-18T09:30:00-05:00",
+      "symbol_scope": [],
+      "impact_tier": 2,
+      "description": "Quarterly options/futures expiry (triple/quad witching), third Friday. Opening index settlement and a heavy closing auction ahead of the S&P quarterly rebalance effective pre-open Mon Dec 21 (ROIV and LNG added; ARE and MOS removed). Expect elevated volume and pinning. UMich final sentiment 10:00 ET.",
+      "source": "news.ifyouspent.com / press.spglobal.com / riotimesonline.com"
+    },
+    {
+      "timestamp": "2026-12-19T00:00:00+00:00",
+      "symbol_scope": [
+        "RTX"
+      ],
+      "impact_tier": 1,
+      "description": "Crypto: RateX (RTX) unlock ~$4.9M (~53% of mkt cap, large relative size), 00:00 UTC Sat.",
+      "source": "kucoin.com"
+    },
+    {
+      "timestamp": "2026-12-20T00:00:00+00:00",
+      "symbol_scope": [
+        "KAITO",
+        "LISTA",
+        "BR",
+        "ZRO"
+      ],
+      "impact_tier": 1,
+      "description": "Crypto unlocks Sun Dec 20: Kaito (KAITO) ~$2.0M at 00:00 UTC; Lista DAO (LISTA) ~$3.0M at 12:00; Bedrock (BR) ~$10.9M (13.5% mkt cap) at 14:00; LayerZero (ZRO) ~$16.3M (3.16% mkt cap) at 15:00, the largest by KuCoin value.",
+      "source": "kucoin.com / wisevoter.com"
+    },
+    {
+      "timestamp": "2026-12-21T09:30:00-05:00",
+      "symbol_scope": [
+        "ROIV",
+        "LNG",
+        "ARE",
+        "MOS"
+      ],
+      "impact_tier": 1,
+      "description": "LOOKAHEAD: S&P 500 quarterly rebalance effective at the open (ROIV and LNG in; ARE and MOS out).",
+      "source": "press.spglobal.com"
+    },
+    {
+      "timestamp": "2026-12-23T08:30:00-05:00",
+      "symbol_scope": [],
+      "impact_tier": 2,
+      "description": "LOOKAHEAD: Q3 GDP (third estimate) and November PCE/core PCE (single source, Dec 23 08:30 ET). Holiday-thinned week; FedEx, Lennar and General Mills dates are not yet confirmed.",
+      "source": "kagels-trading.com / news.ifyouspent.com"
     }
   ],
   "fetch_errors": [
     "Programmatic fetcher not used: FMP_API_KEY unset; FRED feed emits spurious FOMC Minutes dates. Events assembled manually from press calendars.",
     "Alpaca MCP not used for calendar data (prior runs: 401 on market data).",
-    "Unconfirmed: Oracle FQ2 date; retail sales Dec 11 vs Dec 16; ADI/NAME unlock identity and size; APT unlock size; PUMP date; ADI/UP times. Single-source CPI consensus."
+    "Unconfirmed: BoJ timing and outcome (hike vs hold); ECB hike vs pause; Pieverse unlock $ value (single source); STRK unlock time; PPI and retail sales consensus differ by source; FedEx/Lennar/General Mills dates; no EPS/revenue consensus for Micron/Nike/Cintas/Darden/Carnival beyond press roundups."
   ]
 }
